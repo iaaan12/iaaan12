@@ -1,37 +1,71 @@
-<a href="https://holasoyian.vercel.app"><img src="assets/ian.svg" width="100%" alt="Ian. Landings para Shopify, apps y automatizaciones"></a>
+<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/banner-light.png"><img src="assets/banner-dark.png" alt="Dos personajes punteados sostienen una ventana que dice ian" width="100%"></picture></p>
 
-Hola, soy Ian Gianera, de Salta, Argentina. Diseño y desarrollo landings para Shopify, y también hago las herramientas que me faltan: bots, apps y automatizaciones con IA.
+<h1 align="center">Hola 👋, soy Ian Gianera</h1>
 
-Desde 2020 tengo mi propia casa de comidas, Delicias Urbanas. Ahí aprendí lo que después aplico en las tiendas de otros: si el cliente duda, se va.
+<h3 align="center">Diseñador y desarrollador Shopify</h3>
 
-[Ver mi portfolio](https://holasoyian.vercel.app) o [escribirme por LinkedIn](https://www.linkedin.com/in/ian-gianera-1b66a5384)
+<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/typing-light.svg"><img src="assets/typing-dark.svg" alt="Landings para Shopify, apps y automatizaciones, bots con IA" width="460"></picture></p>
 
-## Proyectos para empezar
+<p align="center">Diseño tiendas que se entienden rápido y construyo las herramientas que me faltan.</p>
 
-<a href="https://github.com/iaaan12/makeian"><img src="assets/makeian.webp" width="100%" alt="Makeian: editor visual de automatizaciones"></a>
+<h2 align="center">🚀 Sobre mí</h2>
 
-Un clon local de Make.com. Armás el flujo en un editor visual y corre en tu máquina, con las credenciales cifradas. TypeScript, React y SQLite.
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/retrato-light.png"><img src="assets/retrato-dark.png" alt="Una caja con ojos que saluda, dibujada con caracteres" width="38%" align="right"></picture>
+
+Soy de **Salta, Argentina**. Diseño y desarrollo landings para Shopify, y también hago bots, apps y automatizaciones con IA.
+
+Desde 2020 tengo mi propia casa de comidas, **Delicias Urbanas**. Ahí aprendí lo que después aplico en las tiendas de otros: si el cliente duda, se va.
+
+También soy voluntario en **TECHO Salta**, donde armé [una app](https://techo-ideas.vercel.app) que propone ideas de publicaciones para el equipo.
+
+<br clear="both">
+
+<h2 align="center">🤝 Contacto</h2>
+
+<p align="center">
+<a href="https://holasoyian.vercel.app"><img src="assets/icons/portfolio.svg" width="48" height="48" alt="Portfolio"></a>&nbsp;
+<a href="https://www.linkedin.com/in/ian-gianera-1b66a5384"><img src="assets/icons/linkedin.svg" width="48" height="48" alt="LinkedIn"></a>&nbsp;
+<a href="https://github.com/iaaan12?tab=repositories"><img src="assets/icons/github.svg" width="48" height="48" alt="Repositorios"></a>
+</p>
+
+<h2 align="center">💻 Tecnologías</h2>
+
+<p align="center">
+<img src="assets/icons/shopify.svg" width="48" height="48" alt="Shopify">
+<img src="assets/icons/html.svg" width="48" height="48" alt="HTML">
+<img src="assets/icons/css.svg" width="48" height="48" alt="CSS">
+<img src="assets/icons/javascript.svg" width="48" height="48" alt="JavaScript">
+<img src="assets/icons/typescript.svg" width="48" height="48" alt="TypeScript">
+<img src="assets/icons/react.svg" width="48" height="48" alt="React">
+<img src="assets/icons/nextjs.svg" width="48" height="48" alt="Next.js">
+<img src="assets/icons/nodejs.svg" width="48" height="48" alt="Node.js">
+<img src="assets/icons/postgresql.svg" width="48" height="48" alt="PostgreSQL">
+<img src="assets/icons/supabase.svg" width="48" height="48" alt="Supabase">
+<img src="assets/icons/figma.svg" width="48" height="48" alt="Figma">
+<img src="assets/icons/git.svg" width="48" height="48" alt="Git">
+</p>
+
+<h2 align="center">📦 Proyectos</h2>
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/iaaan12/codelexa"><img src="assets/codelexa.webp" alt="Codelexa: talk to Codex through Alexa"></a><br>Una skill de Alexa que conversa con Codex y recuerda la charla del día. Node.js.</td>
-<td width="50%" valign="top"><a href="https://github.com/iaaan12/modo-vos"><img src="assets/modo-vos.webp" alt="ModoVos: respuestas de chat que suenan a vos"></a><br>Subís una captura de un chat y te da tres respuestas con tu forma de escribir. Next.js y Supabase.</td>
+<td width="50%" valign="top"><a href="https://github.com/iaaan12/makeian"><img src="assets/makeian.png" alt="Makeian"></a><br>Un clon local de Make.com con editor visual y credenciales cifradas.</td>
+<td width="50%" valign="top"><a href="https://github.com/iaaan12/codelexa"><img src="assets/codelexa.png" alt="Codelexa"></a><br>Una skill de Alexa que conversa con Codex y recuerda la charla del día.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/iaaan12/ucasal-student"><img src="assets/ucasal-student.webp" alt="UCASAL Student: el campus pensado para el celular"></a><br>Agenda, pendientes, archivos sin conexión y estudio con IA sobre Moodle. Next.js.</td>
-<td width="50%" valign="top"><a href="https://github.com/iaaan12/saeta-avisos"><img src="assets/saeta-avisos.webp" alt="SAETA Avisos: bot de Telegram para colectivos"></a><br>Le escribís como a una persona y te avisa cuándo pasa el colectivo. TypeScript y PostgreSQL.</td>
+<td width="50%" valign="top"><a href="https://github.com/iaaan12/modo-vos"><img src="assets/modo-vos.png" alt="ModoVos"></a><br>Subís la captura de un chat y te da tres respuestas con tu forma de escribir.</td>
+<td width="50%" valign="top"><a href="https://github.com/iaaan12/ucasal-student"><img src="assets/ucasal-student.png" alt="UCASAL Student"></a><br>El campus de la facultad en el celular, con agenda y archivos sin conexión.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/iaaan12/saeta-avisos"><img src="assets/saeta-avisos.png" alt="SAETA Avisos"></a><br>Un bot de Telegram que te avisa cuándo pasa el colectivo.</td>
+<td width="50%" valign="top"><a href="https://github.com/iaaan12/deliciasurbanas"><img src="assets/deliciasurbanas.png" alt="Delicias Urbanas"></a><br>La web de mi casa de comidas, con pedido por WhatsApp.</td>
 </tr>
 </table>
 
-## Ya en uso
+<h2 align="center">📊 Estadísticas</h2>
 
-<table>
-<tr>
-<td width="50%" valign="top"><a href="https://github.com/iaaan12/deliciasurbanas"><img src="assets/deliciasurbanas.webp" alt="Delicias Urbanas"></a><br>La web donde vendo la comida de mi negocio, con pedido por WhatsApp.</td>
-<td width="50%" valign="top"><a href="https://github.com/iaaan12/Techo-Ideas"><img src="assets/Techo-Ideas.webp" alt="TECHO Ideas"></a><br>Ideas de publicaciones para TECHO Salta, donde soy voluntario.</td>
-</tr>
-</table>
+<p align="center"><img src="assets/stats.svg" width="540" alt="Contribuciones totales, racha actual y mejor racha"></p>
 
-## Con qué trabajo
+<h2 align="center">📈 Actividad</h2>
 
-Shopify y Liquid para tiendas. TypeScript, React y Next.js para apps. Node.js, PostgreSQL y Supabase por detrás. Figma y GSAP para el diseño y el movimiento.
+<p align="center"><img src="assets/activity.svg" width="100%" alt="Contribuciones por semana en el último año"></p>
